@@ -12,6 +12,7 @@ dependencies = [
     "livekit-agents[silero,speechmatics,turn-detector]~=1.5",
     "livekit-plugins-ai-coustics~=0.2",
     "mem0ai>=2.0.2",
+    "openai>=2.36.0",
     "python-dotenv",
 ]
 

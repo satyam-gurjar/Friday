@@ -17,6 +17,7 @@ dependencies = [
     { name = "livekit-agents", extra = ["silero", "speechmatics", "turn-detector"] },
     { name = "livekit-plugins-ai-coustics" },
     { name = "mem0ai" },
+    { name = "openai" },
     { name = "python-dotenv" },
 ]
 
@@ -32,6 +33,7 @@ requires-dist = [
     { name = "livekit-agents", extras = ["silero", "speechmatics", "turn-detector"], specifier = "~=1.5" },
     { name = "livekit-plugins-ai-coustics", specifier = "~=0.2" },
     { name = "mem0ai", specifier = ">=2.0.2" },
+    { name = "openai", specifier = ">=2.36.0" },
     { name = "python-dotenv" },
 ]
 
